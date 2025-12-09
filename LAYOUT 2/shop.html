@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Handbags</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold fs-3 text-light" href="#">LUXE</a>
+
+            <!-- Search bar -->
+            <form class="d-none d-lg-block ms-3 search-box" style="width: 300px; margin-left: 50px;">
+                <input type="text" class="form-control" placeholder="Search your bags">
+            </form>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item nav-content"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item nav-content"><a class="nav-link active" href="shop.html">Shop</a></li>
+                    <li class="nav-item nav-content"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item nav-content"><a class="nav-link" href="product.html">Our Product</a></li>
+                    <li class="nav-item nav-content"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <!-- Icons -->
+                <div class="ms-3 d-flex gap-3">
+                    <i class='bx bx-user-circle' style="font-size: 25px;"></i>
+                    <i class='bx bxs-cart' style="font-size: 25px;"></i>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+<!--  SHOP BANNER  -->
+<div class="container-fluid">
+    <div class="row g-5">
+
+        <!-- LEFT SECTION -->
+        <div class="col-md-6 left-section align-items-center">
+            <img src="shop.jpeg" alt="Model">
+
+            <div class="offer-text text-center">
+                <h5 class="mb-2">GET UP TO</h5>
+                <h1>60%</h1>
+                <h3>OFF</h3>
+                <a href="#" class="shopb-btn mt-3 d-inline-block">Shop now →</a>
+            </div>
+        </div>
+
+        <!-- RIGHT SECTION -->
+        <div class="col-md-6 right-section text-center">
+
+            <p class="mt-4 mb-1">
+                Additionally Save ₹250/- ON<br> ORDERS Over ₹2990/-
+            </p>
+
+            <div class="coupon-box">
+                <i class='bx bx-cut'></i>
+                <small>Use this code</small>
+                <div class="coupon-code">BAGGIT220</div>
+            </div>
+
+            <p class="mt-5 mb-1">
+                Additionally Save ₹250/- ON<br> ORDERS Over ₹2990/-
+            </p>
+
+            <div class="coupon-box">
+                <i class='bx bx-cut'></i>
+                <small>Use this code</small>
+                <div class="coupon-code">BAGGIT550</div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!--  FILTER  -->
+  <div class="container py-5" style="height: 1200px;">
+
+        <!-- TITLE ROW -->
+        <div class="row mb-5 text-center">
+            <h2>Up to 60% off Sale</h2>
+            <p class="text-muted">Handbags 9 Products</p>
+
+            <div class="container mt-5">
+                <div class="dropdown sort-dropdown">
+                    <button class="btn dropdown-toggle justify-content-left g-5" type="button" data-bs-toggle="dropdown"
+                        style="width: 200px; margin-left: 800px;">
+                        Best Sellers
+                    </button>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Featured</a></li>
+                        <li><a class="dropdown-item" href="#">Newest</a></li>
+                        <li><a class="dropdown-item" href="#">Price, Low to high</a></li>
+                        <li><a class="dropdown-item" href="#">Price, high to low</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="row" style="width: 200px;">
+
+            <!-- LEFT FILTER COLUMN -->
+            <div class="col-md-3">
+                <div class="dropdown">
+                    <button class="btn filter-price-btn dropdown-toggle" data-bs-toggle="dropdown" style="background-color: #f5be00; color: white;">
+                        Price
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">₹500 - ₹1000</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price"></span>₹1500 - ₹1800</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price"></span>₹2000 - ₹2250</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price"></span>₹2250 - ₹3225</span></span>
+                        </label>
+
+                    </div>
+                </div><hr width="300px">
+
+                <div class="dropdown">
+                    <button class="btn filter-price-btn dropdown-toggle" data-bs-toggle="dropdown" style="background-color: #f5be00; color: white;">
+                        Material
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Leather</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Canvas</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Suede</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Nylon</span></span>
+                        </label>
+
+                    </div>
+                </div><hr width="300px">
+
+                <div class="dropdown">
+                    <button class="btn filter-price-btn dropdown-toggle" data-bs-toggle="dropdown" style="background-color: #f5be00; color: white;">
+                        Colour
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Pink</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Blue</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Brown</span></span>
+                        </label>
+
+                        <label class="price-item">
+                            <input type="radio" name="price">
+                            <span><span class="price">Black</span></span>
+                        </label>
+
+                    </div>
+                </div><hr width="300px">
+            </div>
+        </div>
+
+        <!-- RIGHT PRODUCTS GRID -->
+        <div class="col-md-9">
+
+            <div class="row g-4" style="display: grid; grid-template-columns: repeat(2, 1fr); margin-left: 350px;">
+
+                <!-- PRODUCT 1 -->
+                <div class="col-md-6 col-lg-4" style="height: 50px;">
+                    <div class="product-card">
+                        <div class="wishlist-icon">♡</div>
+                        <img src="trend-product 3.jpg" alt="Bag">
+                        <p class="product-title mt-3">Bulu Leather Bag</p>
+
+                        <p class="mb-1">
+                            <span class="text-danger fw-bold">$1,120</span>
+                            <span class="old-price">$1690</span>
+                        </p>
+
+                        <div class="rating mb-2">
+                            <i>★</i><i>★</i><i>★</i><i>★</i><i>☆</i>
+                            <span class="text-muted">(63)</span>
+                        </div>
+
+                        <button class="btn add-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="wishlist-icon">♡</div>
+                        <img src="shop p2.jpg" alt="Bag">
+                        <p class="product-title mt-3">Bulu Leather Bag</p>
+
+                        <p class="mb-1">
+                            <span class="text-danger fw-bold">$960</span>
+                            <span class="old-price">$1180</span>
+                        </p>
+
+                        <div class="rating mb-2">
+                            <i>★</i><i>★</i><i>★</i><i>★</i><i>☆</i>
+                            <span class="text-muted">(55)</span>
+                        </div>
+
+                        <button class="btn add-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="wishlist-icon">♡</div>
+                        <img src="available 1.jpg" alt="Bag">
+                        <p class="product-title mt-3">Bulu Leather Bag</p>
+
+                        <p class="mb-1">
+                            <span class="text-danger fw-bold">$560</span>
+                            <span class="old-price">$830</span>
+                        </p>
+
+                        <div class="rating mb-2">
+                            <i>★</i><i>★</i><i>★</i><i>★</i><i>★</i>
+                            <span class="text-muted">(85)</span>
+                        </div>
+
+                        <button class="btn add-btn">Add to cart</button>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card">
+                        <div class="wishlist-icon">♡</div>
+                        <img src="shop p4.jpg" alt="Bag">
+                        <p class="product-title mt-3">Bulu Leather Bag</p>
+
+                        <p class="mb-1">
+                            <span class="text-danger fw-bold">$890</span>
+                            <span class="old-price">$1190</span>
+                        </p>
+
+                        <div class="rating mb-2">
+                            <i>★</i><i>★</i><i>★</i><i>★</i><i>☆</i>
+                            <span class="text-muted">(65)</span>
+                        </div>
+
+                        <button class="btn add-btn">Add to cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+     <!--  FOOTER  -->
+    <footer class="luxe-footer py-5" style="margin-bottom: 50px; padding-top: 0;">
+        <div class="footer-container">
+
+            <div class="row">
+
+                <!-- BRAND AREA -->
+                <div class="col-md-4" style="margin-right: 180px;">
+                    <h3 class="luxe-title">LUXE</h3>
+                    <p class="small" style="font-size: 18px;">
+                        Discover our curated collection of handcrafted luxury handbags,
+                        where Italian craftsmanship meets contemporary design.
+                    </p>
+
+                    <!-- SOCIAL ICONS -->
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="social-icon text-decoration-none"><i class='bx bxl-facebook'></i></a>
+                        <a href="#" class="social-icon text-decoration-none"><i class='bx bxl-instagram'></i></a>
+                        <a href="#" class="social-icon text-decoration-none"><i class='bx bxl-twitter'></i></a>
+                        <a href="#" class="social-icon text-decoration-none"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+
+                <!-- LINKS COL 1 -->
+                <div class="col-md-2 footer-links">
+                    <ul class="list-unstyled">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Our Product</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <!-- LINKS COL 2 -->
+                <div class="col-md-2 footer-links">
+                    <ul class="list-unstyled">
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Knowledge base</a></li>
+                        <li><a href="#">Live chat</a></li>
+                    </ul>
+                </div>
+
+                <!-- LINKS COL 3 -->
+                <div class="col-md-2 footer-links">
+                    <ul class="list-unstyled">
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Our team</a></li>
+                        <li><a href="#">Leadership</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- COPYRIGHT ROW -->
+            <div class="d-flex footer-bottom g-2 mt-5">
+                <p class="mb-0">© 2024 by Luxe. All rights reserved.</p>
+
+                <div style="margin-left:550px;">
+                    <a href="#" class="text-light text-decoration-none">Terms & Conditions</a>
+                    <a href="#" class="text-light text-decoration-none" style="margin-left: 50px;">Privacy Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+</body>
